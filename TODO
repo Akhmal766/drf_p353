@@ -1,0 +1,7 @@
+django-filter djangorestframework drf-spectacular pillow psycopg2-binary
+
+8. changepassword
+9. register paytida (first_name user-261823)
+10. profiledagi malumotlarni ozgartirish
+
+user = HiddenField(default=CurrentUserDefault())
